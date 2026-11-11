@@ -1,0 +1,14 @@
+[project]
+name = "regional-geography-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Chaitanya", email = "peesapvenk@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.4.7",
+    "langchain-community>=0.4.2",
+    "pypdf>=6.21.4",
+]
